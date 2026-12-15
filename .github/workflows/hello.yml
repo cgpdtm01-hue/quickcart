@@ -1,13 +1,22 @@
 name: Hello  # Workflow name
 
-on: push  # when someone push the code ac
+#on: push  # when someone push the code automation runs the jobs
+
+on:
+  push:
+  workflow_dispatch: 
+    inputs:
+      name:
+        description: "Paras Rathour"
+        required: true
+        default: "World"
 
 jobs:
-    say-Hello: #name of the jobs
-      runs-on: ubuntu-latest  # where it runs
+    say-Hello:                                      #name of the jobs
+      runs-on: ubuntu-latest                        # where it runs
       steps:
           - name: grettings
-            run: echo "Hello"
+            run: echo, ${{ github.event.inputs.name }}
           - name: bye
             run: echo "bye"
 
@@ -15,9 +24,9 @@ jobs:
       runs-on: ubuntu-latest  # where it runs
       steps:
           - name: newsetp1
-            run: echo "Hello"
+            run: echo "step1"
           - name: newsetp2
-            run: echo "bye"
+            run: echo "step2"
 
 
 
