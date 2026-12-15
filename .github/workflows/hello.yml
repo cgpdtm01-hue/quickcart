@@ -1,0 +1,23 @@
+name: Hello  # Workflow name
+
+on: push  # when someone push the code ac
+
+jobs:
+    say-Hello: #name of the jobs
+      runs-on: ubuntu-latest  # where it runs
+      steps:
+          - name: grettings
+            run: echo "Hello"
+          - name: bye
+            run: echo "bye"
+
+    newjob: #name of the jobs
+      runs-on: ubuntu-latest  # where it runs
+      steps:
+          - name: newsetp1
+            run: echo "Hello"
+          - name: newsetp2
+            run: echo "bye"
+
+
+
