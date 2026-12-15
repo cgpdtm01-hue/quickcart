@@ -16,7 +16,7 @@ jobs:
       runs-on: ubuntu-latest                        # where it runs
       steps:
           - name: grettings
-            run: echo, ${{ github.event.inputs.name }}
+            run: echo "${{ github.event.inputs.name }}"
           - name: bye
             run: echo "bye"
 
